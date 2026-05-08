@@ -1,0 +1,29 @@
+<h1>
+
+  Sistema API
+
+</h1>
+
+<button
+  (click)="agregar()">
+
+  Agregar
+
+</button>
+
+<hr>
+
+<div
+  *ngFor="let item of items$ | async">
+
+  {{ item.nombre }}
+
+</div>
+
+<hr>
+
+<a routerLink="/privado">
+
+  Ir privado
+
+</a>
